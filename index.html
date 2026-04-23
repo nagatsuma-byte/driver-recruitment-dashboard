@@ -35,7 +35,40 @@
   .rank-card h3 .icon{width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px}
   .icon-good{background:#d1fae5;color:#059669}.icon-bad{background:#fee2e2;color:#dc2626}
   .rank-item{display:flex;align-items:center;padding:10px 0;border-bottom:1px solid #f1f5f9}
-  .rank-item:last-child{borderground:#fef2f2;color:#dc2626}
+  .rank-item:last-child{border-bottom:none}
+  .rank-num{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;margin-right:12px;flex-shrink:0}
+  .rn-gold{background:#fef3c7;color:#92400e}.rn-silver{background:#f1f5f9;color:#475569}.rn-bronze{background:#fde68a;color:#78350f}.rn-def{background:#f8fafc;color:#94a3b8}
+  .rank-info{flex:1;min-width:0}
+  .rank-name{font-size:13px;font-weight:600;color:#1e293b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .rank-detail{font-size:11px;color:#94a3b8;margin-top:2px}
+  .rank-bar-wrap{width:100%;height:6px;background:#f1f5f9;border-radius:3px;margin-top:4px;overflow:hidden}
+  .rank-bar{height:100%;border-radius:3px}
+  .rb-green{background:linear-gradient(90deg,#34d399,#059669)}.rb-red{background:linear-gradient(90deg,#fca5a5,#dc2626)}
+  .rank-rate{font-size:18px;font-weight:900;margin-left:12px;flex-shrink:0;width:60px;text-align:right}
+  .rate-g{color:#059669}.rate-r{color:#dc2626}
+  .heat-wrap{overflow-x:auto;margin-bottom:44px}
+  .heat-table{width:100%;border-collapse:separate;border-spacing:0;font-size:11px;min-width:900px}
+  .heat-table th{padding:8px 5px;text-align:center;font-weight:600;white-space:nowrap}
+  .heat-table .corner{background:#1e293b;color:#fff;text-align:left;position:sticky;left:0;z-index:2;min-width:150px;font-size:12px}
+  .heat-table .loc-h{background:#1e293b;color:#fff;font-size:10px}
+  .heat-table td{padding:6px 4px;text-align:center;border-bottom:1px solid #f1f5f9;font-size:11px;font-weight:600}
+  .heat-table td:first-child{text-align:left;font-weight:700;color:#1e293b;position:sticky;left:0;background:#fff;z-index:1;min-width:150px;font-size:12px}
+  .heat-table tbody tr:hover td{background:#fefce8!important}
+  .heat-table .total-row td{font-weight:700;background:#f8fafc!important;border-top:2px solid #e2e8f0}
+  .hr0{color:#cbd5e1;background:#fff}.hr1{color:#dc2626;background:#fef2f2}.hr2{color:#92400e;background:#fffbeb}
+  .hr3{color:#065f46;background:#ecfdf5}.hr4{color:#fff;background:#059669}
+  .detail-section{margin-bottom:44px}
+  .dtable-wrap{overflow-x:auto}
+  .dtable{width:100%;border-collapse:separate;border-spacing:0;font-size:12px;min-width:800px}
+  .dtable th{background:#f8fafc;color:#64748b;padding:10px 6px;text-align:center;font-weight:600;font-size:11px;letter-spacing:.5px;border-bottom:2px solid #e2e8f0}
+  .dtable th:first-child,.dtable th:nth-child(2){text-align:left}
+  .dtable td{padding:9px 6px;text-align:center;border-bottom:1px solid #f1f5f9}
+  .dtable td:first-child{text-align:left;font-weight:700;color:#1e293b}
+  .dtable td:nth-child(2){text-align:left;font-weight:500;color:#475569}
+  .dtable tbody tr:hover td{background:#f8fafc}
+  .dtable .job-subtotal td{font-weight:700;background:#faf5ff;border-top:1px solid #e9d5ff}
+  .rb{display:inline-block;padding:3px 10px;border-radius:12px;font-size:11px;font-weight:700}
+  .rb-h{background:#ecfdf5;color:#059669}.rb-m{background:#fffbeb;color:#d97706}.rb-l{background:#fef2f2;color:#dc2626}
   .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:44px}
   .grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin-bottom:44px}
   .card{background:#fff;border-radius:16px;padding:24px;box-shadow:0 1px 3px rgba(0,0,0,.06);border:1px solid #e2e8f0}
@@ -139,7 +172,7 @@
     <div class="card"><div class="card-title">è·ç¨®å¥ ææ¬¡é¢æ¥çæ¨ç§»</div><div class="chart-wrap-tall"><canvas id="chartJobIvRate"></canvas></div></div>
     <div class="card"><div class="card-title">è·ç¨®å¥ ææ¬¡åå®çæ¨ç§»</div><div class="chart-wrap-tall"><canvas id="chartJobOfRate"></canvas></div></div>
   </div>
-  <div class="insight"><div class="insight-t">Key Insights â ãã§ã¼ãºå¥ç§»ç®¡çãã¬ã³ãï¼ãã©ã¤ãã¼ï¼</div><div class="insight-b" id="phaseInsight"></div></div>
+  <div class="insight"><div class="insight-t">Key Insights â ãã§ã¼ãºå¥ç§»ç®¡çãã¬ã³ãï¼ãã©ã¤ãã¼ï¼</div><div class="insight-b" id="phaseInsight"></div></div>
   <div class="detail-section">
     <div class="stitle">ãã©ã¤ãã¼è·ç¨® Ã æ ç¹å¥ ãã§ã¼ãºç§»ç®¡ç è©³ç´°ãã¼ãã«</div>
     <div class="card dtable-wrap" style="padding:16px">
@@ -321,7 +354,7 @@ dtb.innerHTML+=`<tr class="job-subtotal" style="background:#f0f9ff!important;bor
 document.getElementById('trendInsight').innerHTML=`
   <span class="tg tg-r">æ³¨æ</span>ãã©ã¤ãã¼å¨ä½ã®å¥ç¤¾çãæãã¨ã«å¤åãé¢æ¥è¨­å®çã®æ¹åãæ¥å<br>
   <span class="tg tg-g">å¼çå®å®</span>å¼çå¶æ¥­æã¯3ã¶æéãã¦å®å®ããæ¡ç¨å®ç¸¾ãç¶­æ<br>
-  <span class="tg tg-a">2tãã©ã¤ãã¼èª²é¡</span>å¿åæ°ã¯å®å®ãã¦ãããå¥ç¤¾çãå¨è·ç¨®ã§æä½æ°´æºãé·æ´¤ç°ã®2tã¯30ä»¶å¿åã§å¥ç¤¾ã¼ã­<br>
+  <span class="tg tg-a">2tãã©ã¤ãã¼èª²é¡</span>å¿åæ°ã¯å®å®ãã¦ãããå¥ç¤¾çãå¨è·ç¨®ã§æä½æ°´æºãé·æ´¥ç°ã®2tã¯30ä»¶å¿åã§å¥ç¤¾ã¼ã­<br>
   <span class="tg tg-b">ãæ°ãåèå¥½èª¿</span>3ã¶æéãã¦å¿åæ°ããããé¢æ¥ç§»ç®¡çã®æ¹åã§ãããªãå¥ç¤¾å¢ãè¦è¾¼ãã`;
 </script>
 </body>
